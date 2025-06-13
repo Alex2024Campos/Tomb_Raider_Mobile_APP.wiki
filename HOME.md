@@ -11,6 +11,7 @@
  Essa documentação é dividida em:
 1. **Pesquisa:** Apresenta as informações do jogo utilizado de referência para a prototipação e desenvolvimento do aplicativo mobile.
 2. **Protótipo:** Descreve sobre a prototipação do aplicativo mobile e suas funcionalidades.
+3. **Criação da APlicação**
 
 
 ## Sumário
