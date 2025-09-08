@@ -32,3 +32,14 @@
 3. [Criação da Aplicação](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/3.-Cria%C3%A7%C3%A3o-da-Aplica%C3%A7%C3%A3o)<br>
 
 4. [Codificação](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/4.-Codifica%C3%A7%C3%A3o) <br>
+
+5. [Relatório das Duplas](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/5.-Relat%C3%B3rio-das-Duplas) <br>
+ 5.1. [Conceito da Fase](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/5.-Relat%C3%B3rio-das-Duplas#51-relat%C3%B3rio-das-duplas---alex-campos-de-oliveira-e-kauan-merida)<br> 
+ 5.2. [Relatório do Aluno Alex Campos de Oliveira](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/5.-Relat%C3%B3rio-das-Duplas#52-relat%C3%B3rio-do-aluno-alex-campos-de-oliveira)<br> 
+ 5.3. [ Relatório do Aluno Kauan Merida](hhttps://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/5.-Relat%C3%B3rio-das-Duplas#53-relat%C3%B3rio-do-aluno-kauan-merida)<br> 
+ 5.4. [Relatório das Duplas - Alex Campos de Oliveira e Guilherme Henrique](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/5.-Relat%C3%B3rio-das-Duplas#54-relat%C3%B3rio-das-duplas---alex-campos-de-oliveira-e-guilherme-henrique)<br> 
+
+6. [Diagramas UML](https://github.com/Alex2024Campos/Tomb_Raider_Mobile_APP/wiki/6.-Diagramas-UML) <br>
+ 5.1. [Conceito da Fase]()<br> 
+ 5.1. [Conceito da Fase]()<br> 
+ 5.1. [Conceito da Fase]()<br> 
